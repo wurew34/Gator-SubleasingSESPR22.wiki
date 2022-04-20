@@ -30,7 +30,7 @@ Sample Body:
 }
 ```
 
-Sample Response :
+Sample Response:
 
 ```json
 {
@@ -60,7 +60,7 @@ Sample Body:
 }
 ```
 
-Sample Response
+Sample Response:
 
 ```json
 {
@@ -85,7 +85,7 @@ Method: `GET`
 
 Sample Body: N/A
 
-Sample Response
+Sample Response:
 
 ```json
 {
@@ -104,6 +104,49 @@ Sample Response
 
 API Test in Postman:
 ![Postman_2SIRSswsuZ](https://user-images.githubusercontent.com/59619342/161340983-48568371-1d0b-4616-8eb0-bcacea2d04e3.png)
+### 3. Update User:
+
+##### Request
+
+Method: `PUT`
+
+##### Target URL: `'http://localhost:8080/api/user'`
+
+##### Header: `Authorization: Bearer {token}`
+
+##### Example:
+
+Sample Body: 
+```json
+{
+  "first_name": "Munis",
+  "last_name": "Tanwar",
+  "email": "munish@gmail.com",
+  "password": "$2a$14$AwE5uCJ/ZkKfj5weIB3QquivGh.P./bGgRfFsxAc0ZRwcHkZgeUoi",
+  "user_id": "624767d1023fda606f312a29"
+}
+```
+
+Sample Response:
+
+```json
+{
+  "_id": "624767d1023fda606f312a29",
+  "first_name": "Munis",
+  "last_name": "Tanwar",
+  "email": "munish@gmail.com",
+  "password": "$2a$14$AwE5uCJ/ZkKfj5weIB3QquivGh.P./bGgRfFsxAc0ZRwcHkZgeUoi",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJGaXJzdF9uYW1lIjoiSmFja3NvbiIsIkxhc3RfbmFtZSI6Ild1IiwiRW1haWwiOiJtdW5pc2hAZ21haWwuY29tIiwiVWlkIjoiNjI0NzY3ZDEwMjNmZGE2MDZmMzEyYTI5IiwiZXhwIjoxNjUwNTc5MDExfQ.fQ1fyJcpU9lmV8l9ft71n8Pol9uakdSwxLd2H-9Nyhc",
+  "refresh_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJGaXJzdF9uYW1lIjoiIiwiTGFzdF9uYW1lIjoiIiwiRW1haWwiOiIiLCJVaWQiOiIiLCJleHAiOjE2NTEwOTc0MTF9.fZEn5z255J6T_Iid43ZJ5XS-Ky5zIVPsdrjOKz9GAMk",
+  "created_at": "2022-04-01T21:00:01Z",
+  "updated_at": "2022-04-20T22:30:22.911Z",
+  "user_id": "624767d1023fda606f312a29"
+}
+```
+
+API Test in Postman:
+![Postman_gDH2kKmCH5](https://user-images.githubusercontent.com/59619342/164336183-3b81bc55-0d1c-4ea1-a56b-bb1328e62594.png)
+
 
 ## Lease Endpoints
 
