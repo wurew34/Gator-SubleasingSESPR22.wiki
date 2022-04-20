@@ -1,9 +1,9 @@
 
-### Steps to run backend:
+# Steps to run backend:
 
 - Run `go run main.go` in server folder.
 
-### REST API Documentation
+# REST API Documentation
 
 The Postman commands and sample examples can be viewed here : [https://documenter.getpostman.com/view/10332145/UVkvHsNy](https://documenter.getpostman.com/view/10332145/UVkvHsNy)
 
