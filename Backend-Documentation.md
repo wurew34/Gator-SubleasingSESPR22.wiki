@@ -626,7 +626,103 @@ Sample Response
 API Test in Postman:
 ![Postman_XPpBdNAKVJ](https://user-images.githubusercontent.com/59619342/161353058-ce8308d7-0367-4cb9-92c7-20e519a613bb.png)
 
-### 7. Delete Lease By ID:
+### 6. Get Lease By User:
+
+##### Request
+
+Method: `GET`
+
+##### Target URL: `'http://localhost:8080/api/user_leases/61fdc48d079c119e946e9df0'`
+
+##### Header: `Authorization: Bearer {token}`
+
+##### Example:
+
+Sample Body: NA
+
+Sample Response
+
+```json
+[
+  {
+    "_id": "620b4175b350d31606b5c68a",
+    "user_id": "61fdc48d079c119e946e9df0",
+    "lease_id": "620b4175b350d31606b5c68a",
+    "title": "Campus Lodge",
+    "description": "Hideaway",
+    "price": 550,
+    "term": 13,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "location": {
+      "type": "",
+      "coordinates": null
+    },
+    "created_at": "0001-01-01T00:00:00Z",
+    "updated_at": "2022-02-15T06:05:55.579Z"
+  },
+  {
+    "_id": "621fdc14ad61251c561117bf",
+    "user_id": "61fdc48d079c119e946e9df0",
+    "lease_id": "621fdc14ad61251c561117bf",
+    "title": "Hideaway",
+    "description": "Used to be Campus Lodge",
+    "price": 484,
+    "term": 15,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "location": {
+      "type": "",
+      "coordinates": null
+    },
+    "created_at": "2022-03-02T21:05:24.609Z",
+    "updated_at": "2022-03-02T21:05:24.609Z"
+  },
+  {
+    "_id": "621fe106884dc4b2a6ea27ec",
+    "user_id": "61fdc48d079c119e946e9df0",
+    "lease_id": "621fe106884dc4b2a6ea27ec",
+    "title": "University Commons",
+    "description": "University Commons share bathrooms",
+    "price": 484,
+    "term": 15,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "address": "\"2601 SW Archer Rd, Gainesville, FL 32608\"",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        29.6300866,
+        -82.3625437
+      ]
+    },
+    "created_at": "2022-03-02T21:26:30.227Z",
+    "updated_at": "2022-03-02T21:26:30.227Z"
+  },
+  {
+    "_id": "62200d43c8b1227ab7eaacb6",
+    "user_id": "61fdc48d079c119e946e9df0",
+    "lease_id": "62200d43c8b1227ab7eaacb6",
+    "title": "Niche",
+    "description": "Near Walmart",
+    "price": 584,
+    "term": 15,
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "location": {
+      "type": "",
+      "coordinates": null
+    },
+    "created_at": "2022-03-03T00:35:15.598Z",
+    "updated_at": "2022-03-03T00:35:15.598Z"
+  }
+]
+```
+
+API Test in Postman:
+![Postman_eHFswJp5jW](https://user-images.githubusercontent.com/59619342/164338174-344d92d7-7cf5-402b-a8e6-3440c803c492.png)
+
+### 8. Delete Lease By ID:
 
 ##### Request
 
