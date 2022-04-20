@@ -104,7 +104,7 @@ Sample Response:
 
 API Test in Postman:
 ![Postman_2SIRSswsuZ](https://user-images.githubusercontent.com/59619342/161340983-48568371-1d0b-4616-8eb0-bcacea2d04e3.png)
-### 3. Update User:
+### 4. Update User:
 
 ##### Request
 
