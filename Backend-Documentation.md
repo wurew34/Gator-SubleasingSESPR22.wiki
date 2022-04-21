@@ -10,6 +10,7 @@ The Postman commands and sample examples can be viewed here : [https://documente
 ## User Endpoints
 
 ### 1. Register User:
+- This endpoint allows users to signup using first name, last name, email, and password.
 
 ##### Request
 
@@ -42,6 +43,7 @@ API Test in Postman:
 ![Postman_MHoKEiMynF](https://user-images.githubusercontent.com/59619342/161340662-66d6d63d-eec9-4fb4-b853-a6ca9fb27c07.png)
 
 ### 2. Login User:
+- This endpoint allows users to login using email and password.
 
 ##### Request
 
@@ -72,6 +74,7 @@ API Test in Postman:
 ![Postman_ymx0ZVFUw9](https://user-images.githubusercontent.com/59619342/161340769-40b32c5f-dfff-4478-85f1-3e20c6a0e228.png)
 
 ### 3. Get User:
+- This endpoint allows users to fetcher their data.
 
 ##### Request
 
@@ -105,6 +108,7 @@ Sample Response:
 API Test in Postman:
 ![Postman_2SIRSswsuZ](https://user-images.githubusercontent.com/59619342/161340983-48568371-1d0b-4616-8eb0-bcacea2d04e3.png)
 ### 4. Update User:
+- This enpoint allows users to update their data (first name, last name, and email).
 
 ##### Request
 
@@ -151,6 +155,7 @@ API Test in Postman:
 ## Lease Endpoints
 
 ### 1. Create Lease:
+- This endpoint allows users to create lease.
 
 ##### Request
 
@@ -203,6 +208,7 @@ API Test in Postman:
 ![Postman_gMKzAgTJgH](https://user-images.githubusercontent.com/59619342/161341520-c2d16530-eebe-47d1-898f-9b06beee5e47.png)
 
 ### 2. Get Leases:
+- This endpoint allows user to fetch leases using different parameters.
 
 ##### Request
 
@@ -339,6 +345,7 @@ API Test in Postman:
 ![Postman_VFTd1i8OuT](https://user-images.githubusercontent.com/59619342/161347832-c3a6fd80-4e3f-4cd4-91e4-767a369efc71.png)
 
 ### 3. Get Lease By ID:
+- This endpoint fetches lease based on the lease_id.
 
 ##### Request
 
@@ -379,6 +386,7 @@ API Test in Postman:
 ![Postman_gcZzry5dso](https://user-images.githubusercontent.com/59619342/161341778-1d1a348c-be8d-4109-bc48-5819821a0388.png)
 
 ### 4. Get All Leases:
+- This endpoint fetches all the lease data from database.
 
 ##### Request
 
@@ -530,6 +538,7 @@ API Test in Postman:
 ![Postman_KAPyZBIvzp](https://user-images.githubusercontent.com/59619342/161351278-3b033cae-809d-484b-820a-48514fb17b17.png)
 
 ### 5. Get Lease titles for auto-complete search:
+- This endpoint fetches all the lease title which are used for auto-complete search
 
 ##### Request
 
@@ -568,6 +577,7 @@ API Test in Postman:
 ![Postman_8YOoUmYzfC](https://user-images.githubusercontent.com/59619342/161351470-f91de77b-13ba-4c50-bba4-dead5cf216be.png)
 
 ### 6. Update Lease:
+- This endpoint allows user to update their lease listing data.
 
 ##### Request
 
@@ -627,6 +637,7 @@ API Test in Postman:
 ![Postman_XPpBdNAKVJ](https://user-images.githubusercontent.com/59619342/161353058-ce8308d7-0367-4cb9-92c7-20e519a613bb.png)
 
 ### 6. Get Lease By User:
+- This endpoint fetches lease listings made a user.
 
 ##### Request
 
@@ -723,6 +734,7 @@ API Test in Postman:
 ![Postman_eHFswJp5jW](https://user-images.githubusercontent.com/59619342/164338174-344d92d7-7cf5-402b-a8e6-3440c803c492.png)
 
 ### 8. Delete Lease By ID:
+- This allows users to delete their lease listing
 
 ##### Request
 
