@@ -6,12 +6,11 @@
 - SignUp page for account creation
 - Profile button and page for account details 
 - Dashboard for apartment listings
-- "Create a Listing" page with detail addition and submission 
+- "Create a Listing" page with detailed addition and submission 
 - Edit and delete listing feature
 - Search feature to look for properties
 - Sort by feature to add filters
 - Listing page when the chosen apartment is selected
-- Switching between various pictures of apartment rooms
 
 # Decriptions for all features:
 
@@ -55,7 +54,7 @@ The Dashboard is an important feature that displays all the properties currently
 
 ![dashboard](https://user-images.githubusercontent.com/56138330/164353250-981a9162-fe33-4260-8219-b34bcaaa9c86.png)
 
-## "Create a Listing" page with detail addition and submission 
+## "Create a Listing" page with detailed addition and submission 
 
 This option allows you to list up your own apartment listing and put in details like name, address, and features of the apartment such as the number of bedrooms and monthly rent. 
 
@@ -83,8 +82,6 @@ The sort by feature is designed to help users sort properties into different gro
 
 ## Listing page when the chosen apartment is selected
 
+Users can select the preferred listing and view the property details along with pictures by conveniently switching between the various options available.
 
-
-
-
-## Switching between various pictures of apartment rooms
+![switching](https://user-images.githubusercontent.com/45046355/161357446-aaa0f6b5-1892-4c5a-85bf-82e0ee6d809b.gif)
