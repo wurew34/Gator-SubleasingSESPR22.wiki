@@ -63,7 +63,11 @@ This option allows you to list up your own apartment listing and put in details 
 
 ## Edit and delete listing feature
 
+The edit and delete options allow the user to make changes to the listed properties by changing the listing options like address, room details, etc., or completing removing the listing.
 
+![edit](https://user-images.githubusercontent.com/45046355/164341099-121396d7-d278-40e0-ae7e-a352d6ca0e43.gif)
+
+![delete](https://user-images.githubusercontent.com/45046355/164341099-121396d7-d278-40e0-ae7e-a352d6ca0e43.gif)
 
 ## Search feature to look for properties
 
@@ -81,9 +85,6 @@ The sort by feature is designed to help users sort properties into different gro
 
 
 
+
+
 ## Switching between various pictures of apartment rooms
-
-
-
-
-
