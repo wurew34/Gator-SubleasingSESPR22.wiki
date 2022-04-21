@@ -6,7 +6,6 @@
 - SignUp page for account creation
 - Profile button and page for account details 
 - Dashboard for apartment listings
-- "Create a Listing" feature
 - "Create a Listing" page with detail addition and submission 
 - Edit and delete listing feature
 - Search feature to look for properties
@@ -56,16 +55,33 @@ The Dashboard is an important feature that displays all the properties currently
 
 ![dashboard](https://user-images.githubusercontent.com/56138330/164353250-981a9162-fe33-4260-8219-b34bcaaa9c86.png)
 
-## "Create a listing" feature
+## "Create a Listing" page with detail addition and submission 
 
-This option allows you to list up your own apartment listing and putting in details like name, address, and features of the apartment such as the number of bedrooms and monthly rent. 
+This option allows you to list up your own apartment listing and put in details like name, address, and features of the apartment such as the number of bedrooms and monthly rent. 
 
 ![creatinglisting](https://user-images.githubusercontent.com/56138330/164353698-7f852cfd-46d9-4b97-a9cb-ee7a3fa38f78.gif)
 
+## Edit and delete listing feature
 
 
 
+## Search feature to look for properties
 
+The search feature lets the user navigate through the various property listings available for sublease according to specific requirements.
+
+![search](https://user-images.githubusercontent.com/45046355/161341456-a06f618d-7e8e-46f2-88b0-5d154475016d.gif)
+
+## Sort by feature to add filters
+
+The sort by feature is designed to help users sort properties into different groups based on the price, alphabetical order, and lease term.
+
+![sort](https://user-images.githubusercontent.com/45046355/161343556-eab7b0cc-f24a-40e2-95e7-f0e88af62b12.gif)
+
+## Listing page when the chosen apartment is selected
+
+
+
+## Switching between various pictures of apartment rooms
 
 
 
